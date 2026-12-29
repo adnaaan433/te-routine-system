@@ -1,0 +1,8 @@
+.streamlit/secrets.toml
+*.db
+*.db-*
+__pycache__/
+.venv/
+# drafts hold member emails: never commit them
+TE_*.json
+TE_*.zip
